@@ -13,13 +13,13 @@ Notes below use placeholders. They describe the work, not the person.
 **Client A: Mobile phone recovery and setup**
 - Replaced and activated a lost SIM card in a prepaid phone
 - Streamlined screens and enabled accessibility features
-- Recovered a lost account [REDACTED]
+- Recovered a lost account password
 - Set up a new phone for online bill payment
 - Follow-up: walked the client through canceling a Microsoft 365 subscription
 
 **Client B: Home internet troubleshooting (5 visits)**
 - Confirmed the internet service was working and showed the client how to log on
-- Troubleshot a Starlink [REDACTED] error. Account ownership was unclear, so I used a portable hotspot to get them online while that was sorted out
+- Troubleshot a Starlink password error. Account ownership was unclear, so I used a portable hotspot to get them online while that was sorted out
 - Installed and configured a smart TV
 - Retrieved my equipment at the last visit
 
@@ -44,7 +44,7 @@ Notes below use placeholders. They describe the work, not the person.
 - Hands-on troubleshooting under time pressure
 - Hardware upgrades and diagnostics
 - Ubuntu and Linux setup, including dual boot
-- Account and [REDACTED] recovery
+- Account and password recovery
 - Mobile device configuration and accessibility
 - Home networking and satellite internet (Starlink)
 - Budget-conscious purchasing and recommendations
